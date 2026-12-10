@@ -13,7 +13,10 @@ Ett ställe för hur Claude ska jobba med mig: hur svaren ska se ut, hur saker s
    - Repository access: **All repositories**
    - Permissions → Repository permissions → **Contents: Read and write** (Metadata: Read-only följer med)
    - Utgångsdatum: så långt som möjligt. GitHub mejlar innan den går ut.
-2. Lägg in den här: repot → **Settings → Secrets and variables → Actions → New repository secret**, namn `SYNC_TOKEN`.
+2. Lägg in den i det här repot: **Settings → Secrets and variables → Actions**. Stanna på fliken **Secrets** (inte Variables) och tryck på den gröna knappen **New repository secret** (inte Environment secret).
+   - Name: `SYNC_TOKEN`
+   - Secret: klistra in nyckeln från steg 1
+   - Tryck **Add secret**
 3. **Actions → Synka instruktioner till alla repon → Run workflow.**
 
 ## Molnchattar utan repo
