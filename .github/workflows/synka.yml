@@ -1,0 +1,29 @@
+name: Synka instruktioner till alla repon
+
+# Körs när CLAUDE.md ändras, varje natt (fångar nya repon) och när du trycker Run workflow.
+on:
+  push:
+    branches: [main]
+    paths: [CLAUDE.md, sync/**, .github/workflows/synka.yml]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: synka
+  cancel-in-progress: false
+
+jobs:
+  synka:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Synka CLAUDE.md
+        env:
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          SELF_REPO: ${{ github.repository }}
+        run: node sync/sync.mjs
