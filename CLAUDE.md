@@ -30,7 +30,7 @@
 ## Mappar och filer
 - Håll ordning: tydlig mappstruktur, och en README som säger vad projektet är och hur man kör eller sätter upp det.
 - Tillfälliga filer och testfiler i scratchpad, aldrig i repot.
-- Det som bara gäller ett visst repo skrivs i repots egen CLAUDE.md, utanför det synkade blocket.
+- Det som bara gäller ett visst repo skrivs i repots egen CLAUDE.md, inte här.
 
 ## Optimera arbetsflödet
 - Kör oberoende saker parallellt och använd subagenter för stora genomläsningar.
