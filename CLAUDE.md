@@ -65,5 +65,6 @@ Tumregler:
 - När en session blir lång och tung: `/overlamning` i stället för att fortsätta.
 
 ## Om de här instruktionerna
-- De finns på ett ställe: repot gabrielkorkis-afk/claude-instruktioner (CLAUDE.md, agents/, skills/). Vill jag ändra något ändras det där, och nästa chatt hämtar den nya versionen av sig själv.
+- De finns på ett ställe: repot gabrielkorkis-afk/claude-instruktioner (CLAUDE.md, agents/, skills/).
+- Vill jag ändra något ändras det där, och nästa chatt hämtar den nya versionen av sig själv.
 - När jag rättar dig på något som borde gälla alltid: föreslå att lägga till det som en regel här.
