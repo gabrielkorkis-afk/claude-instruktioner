@@ -1,8 +1,27 @@
 # Claude-instruktioner
 
-Ett ställe för **hur Claude ska jobba med mig**: hur svaren ska se ut, hur saker byggs, git, mappar och arbetsflöde. Bara det allmänna, inget som gäller ett visst projekt.
+Ett ställe för **hur Claude ska jobba med mig**: regler, roller (agenter) och kommandon. Bara det allmänna – det som gäller ett visst projekt står i det projektets egen `CLAUDE.md`.
 
-- Instruktionerna står i [`CLAUDE.md`](CLAUDE.md). Vill du ändra något, ändra där eller be Claude göra det.
-- **Varje ny chatt i Claude Code på webben hämtar filen när den startar**, via startskriptet i molnmiljön **Default**. En ändring här gäller från nästa chatt.
-- Ingenting kopieras in i dina andra repon. Det som gäller ett visst projekt står i det projektets egen `CLAUDE.md`.
-- Repot är publikt så att chattarna kan hämta filen utan nyckel. Det innehåller inget hemligt.
+## Vad som finns här
+| Mapp/fil | Vad det är |
+|---|---|
+| [`CLAUDE.md`](CLAUDE.md) | Mina regler för alla chattar: svar, byggstandard, git, kostnader, agenter och sessioner |
+| [`agents/`](agents) | Roller som Claude startar själv: senior ingenjör, granskare, testare, UI-designer, felsökare, researcher, skribent, kompositingenjör, CFD-ingenjör |
+| [`skills/`](skills) | Kommandon: `/orkestrera`, `/lagesbild`, `/klart`, `/overlamning` |
+| [`docs/research.md`](docs/research.md) | Hur andra jobbar mest effektivt (Anthropic, GitHub-samlingar, kända användare) med källor |
+| [`docs/lardomar.md`](docs/lardomar.md) | Vad som gick fel i mina egna chattar och vilken regel som förhindrar det nu |
+| [`install.sh`](install.sh) | Installerar allt ovan i `~/.claude` |
+
+## Hur det kommer in i chattarna
+- **Varje ny chatt i Claude Code på webben kör `install.sh` när den startar**, via startskriptet i molnmiljöerna (Default, Aero produktion, jarvis). En ändring här gäller från nästa chatt.
+- På en egen dator: kör
+  ```bash
+  curl -fsSL https://raw.githubusercontent.com/gabrielkorkis-afk/claude-instruktioner/main/install.sh | bash
+  ```
+- Repot är publikt så att chattarna kan hämta det utan nyckel. Det innehåller inget hemligt – lägg aldrig något hemligt här.
+
+## Ändra eller lägga till
+- Ny regel: skriv den i `CLAUDE.md` (håll filen kort).
+- Ny roll: en fil `agents/<namn>.md` med `name`, `description` ("Use PROACTIVELY när …"), ev. `tools` och `model`.
+- Nytt kommando: `skills/<namn>/SKILL.md` med `name` och `description` ("Använd när …").
+- Eller be Claude: "lägg till det som regel i mina instruktioner".
