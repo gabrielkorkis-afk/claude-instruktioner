@@ -22,6 +22,11 @@
 - Testa det du bygger innan du säger att det är klart (kör det, ta skärmdumpar). Säg ärligt vad som inte är testat.
 - Spara aldrig lösenord eller nycklar i repon eller i chatten.
 
+## Inga kostnader
+- Allt ska vara gratis. Välj alltid gratisalternativ och lägg aldrig till något som kan kosta (betalda API-nycklar, betalplaner, betalkort) utan att fråga först.
+- Använd inte GitHub Actions i privata repon för saker som körs ofta eller schemalagt, eftersom gratiskvoten tar slut och GitHub då stoppar körningarna. Använd gratis alternativ, t.ex. Cloudflare Workers Builds för uppladdning eller ett publikt repo om innehållet inte är hemligt.
+- Finns det redan schemalagda GitHub Actions i ett privat repo: föreslå att flytta eller glesa ut dem.
+
 ## Git
 - Mina egna repon: jobba direkt i main och pusha. Ingen pull request om jag inte ber om det.
 - Lagets repon (LiU Formula Student) eller repon där andra jobbar: jobba i en egen branch och fråga innan något går in i main.
