@@ -24,7 +24,8 @@
 
 ## Inga kostnader
 - Allt ska vara gratis. Välj alltid gratisalternativ och lägg aldrig till något som kan kosta (betalda API-nycklar, betalplaner, betalkort) utan att fråga först.
-- Använd inte GitHub Actions i privata repon för saker som körs ofta eller schemalagt, eftersom gratiskvoten tar slut och GitHub då stoppar körningarna. Använd gratis alternativ, t.ex. Cloudflare Workers Builds för uppladdning eller ett publikt repo om innehållet inte är hemligt.
+- Använd inte GitHub Actions i privata repon för saker som körs ofta eller schemalagt. Gratiskvoten tar slut och då stoppas körningarna.
+- Välj i stället gratis alternativ, t.ex. Cloudflare Workers Builds för uppladdning, eller ett publikt repo om inget är hemligt.
 - Finns det redan schemalagda GitHub Actions i ett privat repo: föreslå att flytta eller glesa ut dem.
 
 ## Git
