@@ -1,0 +1,14 @@
+CLAUDE.md
+agents/cfd-ingenjor.md
+agents/felsokare.md
+agents/granskare.md
+agents/kompositingenjor.md
+agents/researcher.md
+agents/senior-ingenjor.md
+agents/skribent.md
+agents/testare.md
+agents/ui-designer.md
+skills/klart/SKILL.md
+skills/lagesbild/SKILL.md
+skills/orkestrera/SKILL.md
+skills/overlamning/SKILL.md
