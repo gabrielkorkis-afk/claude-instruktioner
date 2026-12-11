@@ -1,29 +1,21 @@
-name: Synka instruktioner till alla repon
+name: Ta bort kopiorna i alla repon
 
-# Körs när CLAUDE.md ändras, varje natt (fångar nya repon) och när du trycker Run workflow.
+# Engångsstädning. Instruktionerna hämtas nu av varje chatt när den startar,
+# så de behöver inte ligga som kopior i reponas CLAUDE.md.
 on:
-  push:
-    branches: [main]
-    paths: [CLAUDE.md, sync/**, .github/workflows/synka.yml]
-  schedule:
-    - cron: '17 3 * * *'
   workflow_dispatch:
 
-concurrency:
-  group: synka
-  cancel-in-progress: false
-
 jobs:
-  synka:
+  stada:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - name: Synka CLAUDE.md
+      - name: Ta bort blocket ur CLAUDE.md
         env:
           SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
           OWNER: ${{ github.repository_owner }}
           SELF_REPO: ${{ github.repository }}
-        run: node sync/sync.mjs
+        run: node sync/ta-bort.mjs
