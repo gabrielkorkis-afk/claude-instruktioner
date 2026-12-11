@@ -38,5 +38,4 @@
 - Ser du något som kan automatiseras eller förenklas för mig: föreslå det kort i slutet av svaret.
 
 ## Om de här instruktionerna
-- De finns på ett ställe: repot gabrielkorkis-afk/claude-instruktioner, filen CLAUDE.md. Vill jag ändra något här ändras det där.
-- Ändras filen: uppdatera också startskriptet i molnmiljön Default så att det skriver samma text till ~/.claude/CLAUDE.md.
+- De finns på ett ställe: repot gabrielkorkis-afk/claude-instruktioner, filen CLAUDE.md. Vill jag ändra något här ändras det där, och nästa chatt hämtar den nya versionen av sig själv.
