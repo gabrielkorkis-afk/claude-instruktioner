@@ -11,9 +11,11 @@ Ett ställe för **hur Claude ska jobba med mig**: regler, roller (agenter) och 
 | [`docs/research.md`](docs/research.md) | Hur andra jobbar mest effektivt (Anthropic, GitHub-samlingar, kända användare) med källor |
 | [`docs/lardomar.md`](docs/lardomar.md) | Vad som gick fel i mina egna chattar och vilken regel som förhindrar det nu |
 | [`install.sh`](install.sh) | Installerar allt ovan i `~/.claude` |
+| [`miljo-startskript.sh`](miljo-startskript.sh) | Startskriptet som ligger i molnmiljöerna (kör install.sh, med reserv om GitHub inte svarar) |
 
 ## Hur det kommer in i chattarna
 - **Varje ny chatt i Claude Code på webben kör `install.sh` när den startar**, via startskriptet i molnmiljöerna (Default, Aero produktion, jarvis). En ändring här gäller från nästa chatt.
+- Ny molnmiljö: klistra in `miljo-startskript.sh` som startskript (Settings → miljön → Setup script), eller be Claude göra det.
 - På en egen dator: kör
   ```bash
   curl -fsSL https://raw.githubusercontent.com/gabrielkorkis-afk/claude-instruktioner/main/install.sh | bash
