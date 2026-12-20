@@ -49,6 +49,7 @@ Läses in i varje chatt via CLAUDE.md. Används för att tolka Gabbes frågor so
 | lägga kolet, laminera | layup enligt plybok (ply book), fiberriktning 0/±45/90 |
 | kitet, skära bitarna | kitting: nesting/cut plan av prepreg (DT806) i KMAT-rummet |
 | påsen, vakuumet | envelope bag, release film, breather; läcktest (mbar-fall över tid) |
+| dog meat | tätningstejp (tacky tape, sealant tape) som tätar och stänger vakuumpåsen |
 | baka, ugnen | härdcykel: ramp °C/min, hålltid och temperatur (enligt materialets datablad och repots beslut) |
 | torrt, torra fläckar | dry spots/porositet: hartssvält, kondens, vakuumläcka |
 | bubblor, luft mellan lagren | voids, delaminering |
