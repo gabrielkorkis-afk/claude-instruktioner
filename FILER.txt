@@ -13,3 +13,4 @@ skills/lagesbild/SKILL.md
 skills/orkestrera/SKILL.md
 skills/overlamning/SKILL.md
 skills/proffs/SKILL.md
+skills/proffs/ordlista.md

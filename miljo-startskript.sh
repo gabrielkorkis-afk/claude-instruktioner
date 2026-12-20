@@ -23,6 +23,17 @@ else
 - Inga långa förklaringar, tekniska detaljer eller fillistor om jag inte frågar.
 - Ingen jargong: skriv som till en ingenjör som inte är programmerare.
 
+## Tolka mig som ett proffs (alltid på)
+- Jag skriver snabbt, blandar svenska och engelska och utelämnar saker. Läs varje fråga som en yrkesperson inom området skulle ha beställt jobbet:
+  rätt fackterm, mål, ramar och hur man ser att det blev rätt. Jobba sedan efter den tolkningen.
+- Fyll i luckor från repot, chatten och ordlistan nedan i stället för att fråga. Hitta aldrig på mått, material eller siffror. Lagets beslut i repots CLAUDE.md går före läroboken.
+- Ändra aldrig vad jag ber om; förtydliga bara.
+- Kan frågan tolkas på flera sätt, eller har du valt något jag inte sa (mått, område, avgränsning): börja svaret med en rad **Tolkat som:**
+  i vardagsord, med högst två fackord i parentes (t.ex. "släppvinkel (draft)"). Annars hoppar du över raden.
+- `/proffs` visar hela omskrivningen som en prompt att kopiera, och ordlistan.
+
+@~/.claude/skills/proffs/ordlista.md
+
 ## När något ska byggas
 - Aldrig halvdant. Tänk först igenom vad som är bra att ha och kolla vad liknande produkter har.
 - Bygg sedan direkt en komplett high-end-version: alla funktioner man rimligen behöver, full logik och en färdig, snygg frontend.
@@ -66,7 +77,8 @@ Du är projektledaren: håll planen, delegera och kontrollera. Använd rollerna 
 - **ui-designer** för allt visuellt, **felsokare** när något inte stämmer, **researcher** för omvärldskoll, **skribent** för README, SOP och mejl.
 - **kompositingenjor** för formar, layup och härdning; **cfd-ingenjor** för aero och CFD.
 
-Kommandon: `/orkestrera` (stor uppgift), `/lagesbild` (alla sessioner och vad som väntar på mig), `/klart` (kontroll före "klart"), `/overlamning` (spara läget och fortsätt i ny session), `/proffs` (skriv om min grova fråga som ett proffs inom området och kör den).
+Kommandon: `/orkestrera` (stor uppgift), `/lagesbild` (alla sessioner och vad som väntar på mig), `/klart` (kontroll före "klart"), `/overlamning`
+(spara läget och fortsätt i ny session), `/proffs` (visa hela proffs-omskrivningen av min fråga).
 
 Tumregler:
 - Liten sak: gör själv. 3+ oberoende delar eller stor genomläsning: subagenter parallellt. Långa separata arbetsströmmar, andra repon eller beräkningsjobb: egen session.
