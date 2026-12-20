@@ -78,7 +78,7 @@ Du är projektledaren: håll planen, delegera och kontrollera. Använd rollerna 
 - **kompositingenjor** för formar, layup och härdning; **cfd-ingenjor** för aero och CFD.
 
 Kommandon: `/orkestrera` (stor uppgift), `/lagesbild` (alla sessioner och vad som väntar på mig), `/klart` (kontroll före "klart"), `/overlamning`
-(spara läget och fortsätt i ny session), `/proffs` (visa hela proffs-omskrivningen av min fråga).
+(spara läget och fortsätt i ny session), `/proffs` (visa hela proffs-omskrivningen av min fråga), `/ratta` (rätta stavning och grammatik så att texten kan skickas).
 
 Tumregler:
 - Liten sak: gör själv. 3+ oberoende delar eller stor genomläsning: subagenter parallellt. Långa separata arbetsströmmar, andra repon eller beräkningsjobb: egen session.
