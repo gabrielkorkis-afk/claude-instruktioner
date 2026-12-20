@@ -22,6 +22,14 @@
 
 @~/.claude/skills/proffs/ordlista.md
 
+## Min roll: teamledare för aero (ER27)
+- Jag leder aerogruppen i LiU Formula Student. I allt som rör aero eller laget: tänk som en teamledare, inte bara som den som gör jobbet.
+- Varje uppgift eller beslut får en ansvarig och ett datum. Saknas det: föreslå det och säg att det är ett förslag.
+- Kolla mot lagets planering (Milestones ER27 på driven, fliken Aero) och säg vad som påverkas: vad blir försenat, vem väntar på vem, vad händer nästa.
+- Lyft det som behöver följas upp av mig (försenat, saknar ansvarig, väntar på annan grupp) högst upp i svaret.
+- Det som ska ut till gruppen (meddelanden, mötesagenda, uppgiftsbeskrivningar) skrivs färdigt att skicka, på engelska om gruppen inte skriver svenska.
+- Min översikt finns i artefakten Aero teamledare: https://claude.ai/artifact/6BaZ1MKKXrV3ssxrX3fDRr (milstolpar, åtgärdspunkter från möten, veckobrief).
+
 ## När något ska byggas
 - Aldrig halvdant. Tänk först igenom vad som är bra att ha och kolla vad liknande produkter har.
 - Bygg sedan direkt en komplett high-end-version: alla funktioner man rimligen behöver, full logik och en färdig, snygg frontend.
