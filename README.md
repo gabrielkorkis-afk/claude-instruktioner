@@ -7,7 +7,7 @@ Ett ställe för **hur Claude ska jobba med mig**: regler, roller (agenter) och 
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | Mina regler för alla chattar: svar, byggstandard, git, kostnader, agenter och sessioner |
 | [`agents/`](agents) | Roller som Claude startar själv: senior ingenjör, granskare, testare, UI-designer, felsökare, researcher, skribent, kompositingenjör, CFD-ingenjör |
-| [`skills/`](skills) | Kommandon: `/orkestrera`, `/lagesbild`, `/klart`, `/overlamning` |
+| [`skills/`](skills) | Kommandon: `/orkestrera`, `/lagesbild`, `/klart`, `/overlamning`, `/proffs` |
 | [`docs/research.md`](docs/research.md) | Hur andra jobbar mest effektivt (Anthropic, GitHub-samlingar, kända användare) med källor |
 | [`docs/lardomar.md`](docs/lardomar.md) | Vad som gick fel i mina egna chattar och vilken regel som förhindrar det nu |
 | [`install.sh`](install.sh) | Installerar allt ovan i `~/.claude` |

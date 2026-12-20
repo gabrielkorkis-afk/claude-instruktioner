@@ -54,7 +54,7 @@ Du är projektledaren: håll planen, delegera och kontrollera. Använd rollerna 
 - **ui-designer** för allt visuellt, **felsokare** när något inte stämmer, **researcher** för omvärldskoll, **skribent** för README, SOP och mejl.
 - **kompositingenjor** för formar, layup och härdning; **cfd-ingenjor** för aero och CFD.
 
-Kommandon: `/orkestrera` (stor uppgift), `/lagesbild` (alla sessioner och vad som väntar på mig), `/klart` (kontroll före "klart"), `/overlamning` (spara läget och fortsätt i ny session).
+Kommandon: `/orkestrera` (stor uppgift), `/lagesbild` (alla sessioner och vad som väntar på mig), `/klart` (kontroll före "klart"), `/overlamning` (spara läget och fortsätt i ny session), `/proffs` (skriv om min grova fråga som ett proffs inom området och kör den).
 
 Tumregler:
 - Liten sak: gör själv. 3+ oberoende delar eller stor genomläsning: subagenter parallellt. Långa separata arbetsströmmar, andra repon eller beräkningsjobb: egen session.

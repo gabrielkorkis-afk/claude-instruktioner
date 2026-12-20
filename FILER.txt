@@ -12,3 +12,4 @@ skills/klart/SKILL.md
 skills/lagesbild/SKILL.md
 skills/orkestrera/SKILL.md
 skills/overlamning/SKILL.md
+skills/proffs/SKILL.md
