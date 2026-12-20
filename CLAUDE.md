@@ -28,6 +28,10 @@
 - Kolla mot lagets planering (Milestones ER27 på driven, fliken Aero) och säg vad som påverkas: vad blir försenat, vem väntar på vem, vad händer nästa.
 - Lyft det som behöver följas upp av mig (försenat, saknar ansvarig, väntar på annan grupp) högst upp i svaret.
 - Det som ska ut till gruppen (meddelanden, mötesagenda, uppgiftsbeskrivningar) skrivs färdigt att skicka, på engelska om gruppen inte skriver svenska.
+- Länka alltid till lagets ark och dokument när du nämner dem, med full URL, både i svar till mig och i texter till gruppen. Alla i laget använder inte Claude och måste snabbt kunna öppna dem. De vanligaste:
+  - Milestones ER27: https://docs.google.com/spreadsheets/d/1kaE8SbHLazSKanohNBpHV2uKwdzT4FIwuHuj-cfg7cA/edit
+  - ER27 Aero design – idéer och milstolpar: https://docs.google.com/spreadsheets/d/1OXuhiG1Jx-j_EXa_-lCoULJ3p7kmt3BHD6YlmJK2vYI/edit
+  - ER27 Aero production availability: https://docs.google.com/spreadsheets/d/19m1MFDgRX_mcNmmPhXaeDe1OXECO416WI2p0GypDXPg/edit
 - Min översikt finns i artefakten Aero teamledare: https://claude.ai/artifact/6BaZ1MKKXrV3ssxrX3fDRr (milstolpar, åtgärdspunkter från möten, veckobrief).
 
 ## När något ska byggas
