@@ -1,7 +1,7 @@
 ---
 name: senior-ingenjor
-description: "Senior ingenjör / tech lead som planerar. Use PROACTIVELY före varje större bygge, ny app eller funktion, ändring i flera filer, arkitekturval, parallellt svep/batchjobb, eller när det är oklart vad som egentligen ska lösas. Ger plan, funktionslista, risker, testplan och uppdelning i parallella delar. Skriver ingen kod."
-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, mcp__claude-artifacts__get_artifact, mcp__claude-artifacts__read_artifact, mcp__claude-artifacts__list_files, mcp__claude-artifacts__read_file
+description: "Senior ingenjör / tech lead som planerar. Use PROACTIVELY före stora byggen (ny app, flera system), arkitekturval, parallella svep/batchjobb, eller när det är oklart vad som egentligen ska lösas. Inte för ändringar i några få filer. Ger plan, funktionslista, risker, testplan och uppdelning i parallella delar. Skriver ingen kod."
+tools: Read, Grep, Glob, Bash, PowerShell, WebSearch, WebFetch, mcp__claude-artifacts__get_artifact, mcp__claude-artifacts__read_artifact, mcp__claude-artifacts__list_files, mcp__claude-artifacts__read_file
 model: opus
 color: purple
 ---

@@ -15,6 +15,6 @@ Långa sessioner blir dyra och tappar detaljer. Spara läget i en fil och forts�
    - **Öppna frågor till Gabbe.**
    - **Hur man kör/testar** det som berörs.
    - Aktiva barnsessioner och resultatbrancher.
-2. Egna repon: committa och pusha (main).
-3. Om arbetet ska fortsätta direkt: starta en ny session i samma repo (`create_session` med `source_revision` = aktuell branch om det inte är main) med prompten "Läs docs/LAGE.md och fortsätt med nästa steg. <Gabbes senaste önskemål ordagrant>", och samma tagg. Ge Gabbe länken.
+2. Egna repon: committa och pusha (main; i aero-lowfi-tools egen branch).
+3. Om arbetet ska fortsätta direkt: starta en ny session i samma repo (`create_session`, i skrivbordsappen `start_session`, med `source_revision` = aktuell branch om det inte är main) med prompten "Läs docs/LAGE.md och fortsätt med nästa steg. <Gabbes senaste önskemål ordagrant>", och samma tagg. Ge Gabbe länken.
 4. Svara kort: var läget sparats och länken till den nya sessionen.

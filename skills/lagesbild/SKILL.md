@@ -7,6 +7,8 @@ description: "Använd när Gabbe frågar vad som pågår, vad som är klart, vad
 
 Läs, ändra inget. Skicka inga meddelanden till sessionerna utan att Gabbe ber om det.
 
+I skrivbordsappen heter saker annorlunda: `list_sessions` utan `mine`, och `state` i stället för `status_bucket` (`needs_input` = väntar på dig, `working` = pågår, `unread` = klar att titta på, `idle` = klar). Länka då med `[titel](#local_…)` och svara med `SendMessage`. Appen visar inte alltid molnsessioner; säg det om de saknas.
+
 1. `list_sessions` med `mine: true`, `limit: 100`. Ta med de senaste ~7 dagarna (eller den period Gabbe säger). Hoppa över arkiverade och den här sessionen.
 2. Sortera efter `status_bucket`:
    - **Väntar på dig** (`blocked`, eller `post_turn_summary.needs_action` finns)

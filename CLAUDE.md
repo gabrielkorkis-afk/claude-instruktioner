@@ -56,6 +56,7 @@
 
 ## Git
 - Mina egna repon: jobba direkt i main och pusha. Ingen pull request om jag inte ber om det.
+  Undantag: säger repots egen CLAUDE.md något annat gäller den (aero-lowfi-tools delas av flera: egen branch, aldrig main).
 - Lagets repon (LiU Formula Student) eller repon där andra jobbar: jobba i en egen branch och fråga innan något går in i main.
 - Commit-meddelanden på svenska som säger vad som ändrats och varför.
 
@@ -70,10 +71,10 @@
 - Ser du något som kan automatiseras eller förenklas för mig: föreslå det kort i slutet av svaret.
 
 ## Agenter och sessioner
-Du är projektledaren: håll planen, delegera och kontrollera. Använd rollerna i `~/.claude/agents/` utan att jag ber om det:
-- **senior-ingenjor** planerar före större bygge, svep eller oklara uppgifter.
-- **granskare** granskar innan något pushas till main, publiceras eller blir PR.
-- **testare** kör det på riktigt (riktig data, skärmdumpar) innan något sägs vara klart.
+Du är projektledaren: håll planen, delegera det som lönar sig och kontrollera. Använd rollerna i `~/.claude/agents/` utan att jag ber om det, när uppgiften är stor nog:
+- **senior-ingenjor** planerar stora byggen (ny app, flera system), svep och oklara uppgifter. Ändringar i några få filer planerar du själv.
+- **granskare** granskar före push eller PR i lagets repon, och före stora ändringar i mina egna (ny funktion, sparad data, inloggning). Resten granskar du själv.
+- **testare** klickar igenom hela flöden vid större byggen. Mindre saker kör du själv på riktigt (riktig data, skärmdumpar).
 - **ui-designer** för allt visuellt, **felsokare** när något inte stämmer, **researcher** för omvärldskoll, **skribent** för README, SOP och mejl.
 - **kompositingenjor** för formar, layup och härdning; **cfd-ingenjor** för aero och CFD.
 
@@ -81,11 +82,11 @@ Kommandon: `/orkestrera` (stor uppgift), `/lagesbild` (alla sessioner och vad so
 (spara läget och fortsätt i ny session), `/proffs` (visa hela proffs-omskrivningen av min fråga), `/ratta` (rätta stavning och grammatik så att texten kan skickas).
 
 Tumregler:
-- Liten sak: gör själv. 3+ oberoende delar eller stor genomläsning: subagenter parallellt. Långa separata arbetsströmmar, andra repon eller beräkningsjobb: egen session.
+- Gör själv om det går med en handfull steg. Flera stora, oberoende delar eller en bred genomläsning: subagenter parallellt. Långa separata arbetsströmmar, andra repon eller beräkningsjobb: egen session.
 - Validera ett litet grundfall innan något skalas upp eller körs parallellt.
 - Kolla befintliga sessioner innan en ny skapas, så det inte blir dubbletter.
 - Barnsessioner rapporterar tillbaka till sin förälder när de är klara eller blockerade, bara vid milstolpar. Deras frågor till mig samlas och ställs i föräldern.
-- Säg aldrig klart utan färskt bevis (kört, sett resultatet). Kör `/klart` först.
+- Säg aldrig klart utan färskt bevis (kört, sett resultatet). Större leveranser: kör `/klart` först.
 - När en session blir lång och tung: `/overlamning` i stället för att fortsätta.
 
 ## Om de här instruktionerna

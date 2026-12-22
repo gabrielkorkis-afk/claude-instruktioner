@@ -17,10 +17,12 @@ Huvudsessionen är projektledaren. Den håller planen och helheten, delegerar oc
 | Separata arbetsströmmar som tar lång tid, egna repon eller egna PR:er, beräkningsjobb | **Ny session** med `create_session` (ett ansvar per session). |
 | Ändring i samma fil från flera håll | Aldrig parallellt – en i taget. |
 
-Tumregel: delegera vid 3+ oberoende delar eller 10+ filer att läsa. En subagent blir inte smartare, bara parallell och med färska ögon.
+Tumregel: delegera när delarna är stora och oberoende, eller när genomläsningen annars fyller den här chatten. En subagent blir inte smartare, bara parallell och med färska ögon, och måste läsa in sig från början.
+
+**Verktygen heter olika.** Nedan står molnets namn. I skrivbordsappen: `create_session` = `start_session` (utan taggar), `list_sessions` utan `mine`, `send_message` = `SendMessage` till sessionens `local_…`-id. Där kommer barnens rapporter tillbaka av sig själva, så returkanalen behövs inte.
 
 ## 2. Plan och validering först
-1. Kör `senior-ingenjor` för plan, funktionslista och uppdelning (hoppa över för uppenbara småsaker).
+1. Kör `senior-ingenjor` för plan, funktionslista och uppdelning (hoppa över när planen ryms i några rader).
 2. **Validera ett grundfall innan något skalas upp:** bygg/kör den minsta delen och se att den fungerar (ett test, ett konvergerat CFD-fall, en vy med riktig data). Starta aldrig parallella arbetare på en oprövad grund.
 3. Kolla att rätt problem löses (rätt fråga, rätt driftpunkt, rätt data).
 
@@ -33,7 +35,7 @@ Tumregel: delegera vid 3+ oberoende delar eller 10+ filer att läsa. En subagent
 - Vad den äger (filer/branch/mapp) och vad den inte får röra.
 - Hur "klart" ser ut och hur det verifieras (kommando, skärmdump, test).
 - Returkanal: hämta först ditt eget session-id med `get_session` (utan argument) och skriv in det: "När du är klar eller blockerad: skicka en kort rapport till session `<förälderns id>` med `send_message` – status (KLAR / KLAR_MED_FRÅGOR / BLOCKERAD), resultat, bevis, och frågor till Gabbe. Bara milstolpar, inga stegräknare."
-- "Svara Gabbe på svenska, kort. Push direkt till main i Gabbes egna repon; lagets repon (LiU-Formula-Student) i egen branch."
+- "Svara Gabbe på svenska, kort. Push direkt till main i Gabbes egna repon; lagets repon (LiU-Formula-Student) och aero-lowfi-tools i egen branch, aldrig main. Repots egen CLAUDE.md går före."
 
 **create_session:** `source_url` = repots URL, `title` på svenska, `tags` från fasta listan: `er27-produktion`, `aero-design-cfd`, `skola`, `privat`, `jarvis`, `hub`, `meta`. Beräkningsarbetare: be dem committa bara små resultatfiler till en egen resultatbranch.
 
@@ -43,6 +45,6 @@ Tumregel: delegera vid 3+ oberoende delar eller 10+ filer att läsa. En subagent
 - Ge Gabbe en kort lägestabell (session | status | resultat | länk) vid milstolpar. Använd `/lagesbild` för hela bilden.
 
 ## 5. Kontrollera och leverera
-- `granskare` på ändringarna och `testare` på resultatet (parallellt), lita inte på arbetarnas egna "klart".
+- Kontrollera resultatet själv (diff, körning), lita inte på arbetarnas egna "klart". Lagets repo eller stor ändring: `granskare`. Större bygge med flera flöden: `testare`.
 - Kör `/klart`-checken innan du säger att något är klart.
 - Arkivera barnsessioner först när Gabbe fått resultatet och inget är öppet.

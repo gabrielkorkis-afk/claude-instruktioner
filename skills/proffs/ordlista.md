@@ -32,7 +32,7 @@ Läses in i varje chatt via CLAUDE.md. Används för att tolka Gabbes frågor so
 | Område | Repo | Rätt roll |
 |---|---|---|
 | ER27 aero-produktion: MDF-formar, CATIA, layup, härdning, produktionsappen, aero design-appen | ER27-aero-production | `kompositingenjor` |
-| Aero-verktyg: panelmetod, viskös koppling, VLM, optimering, rans2d/rans3d | aero-lowfi-tools | `cfd-ingenjor` |
+| Aero-verktyg: panelmetod, viskös koppling, VLM, optimering, rans2d/rans3d | aero-lowfi-tools (delas av flera: egen branch, aldrig main) | `cfd-ingenjor` |
 | Lagets CFD: NSC-pipelinen (Fluent, Slurm, yaw-svep), `.liufs`-viewern | LiUFS-Aerodynamics-CFD, LiUFS-AeroCFD (lagets: egen branch) | `cfd-ingenjor` |
 | Lagets skript: bromstryck, banradier, Matlab | LiU-Formula-Student-Scripts (lagets: egen branch) | – |
 | Skola: TMKT39 Maskinelement, TSRT19 Reglerteknik, TMKM22 Materialval, TPPE91, TMMS21 Mekatronik, kandidatarbete | skola | – |

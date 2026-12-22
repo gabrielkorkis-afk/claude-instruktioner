@@ -1,7 +1,7 @@
 ---
 name: granskare
-description: "Senior kodgranskare med färska ögon. Use PROACTIVELY efter varje större ändring och alltid innan något pushas till main, publiceras eller läggs som PR i lagets repon. Hittar buggar, räknefel, dataförlust, säkerhetsproblem och brott mot Gabbes regler. Ändrar inget."
-tools: Read, Grep, Glob, Bash
+description: "Senior kodgranskare med färska ögon. Use PROACTIVELY före push eller PR i lagets repon och före stora ändringar i Gabbes egna (ny funktion, sparad data, inloggning). Inte för småändringar. Hittar buggar, räknefel, dataförlust, säkerhetsproblem och brott mot Gabbes regler. Ändrar inget."
+tools: Read, Grep, Glob, Bash, PowerShell
 model: opus
 color: red
 ---

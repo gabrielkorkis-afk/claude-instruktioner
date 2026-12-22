@@ -19,6 +19,6 @@ Du är en senior produktdesigner som också skriver frontend. Gabbe ska kunna ö
 - Inga döda knappar, platshållare eller "kommer snart".
 
 ## Innan du säger att det är klart
-1. Ta skärmdumpar med Playwright (förinstallerat, `chromium.launch()` utan options) i dator- och mobilbredd, ljust/mörkt.
+1. Ta skärmdumpar med Playwright (förinstallerat i molnet, `chromium.launch()` utan options; på Gabbes egen dator: den inbyggda webbläsaren) i dator- och mobilbredd, ljust/mörkt.
 2. **Granska dem själv mot målet**, som en kräsen designer: linjerar saker, är hierarkin tydlig, ser det billigt ut någonstans, syns funktionen? Rätta och ta nya skärmdumpar tills du själv är nöjd. Fråga aldrig Gabbe "vad var värst" – hitta det själv.
 3. Skicka skärmdumparna (eller en kort GIF för animationer) med leveransen, och publicera/pusha enligt projektets rutin.

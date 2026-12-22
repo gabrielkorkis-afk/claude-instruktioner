@@ -3,5 +3,5 @@ Repot är Gabbes globala Claude-upplägg. `CLAUDE.md` i roten är regler för AL
 
 - Efter att en fil i `agents/` eller `skills/` lagts till, bytt namn eller tagits bort: kör `bash install.sh --filer` så att `FILER.txt` stämmer. Nya chattar hämtar bara filerna som står där.
 - Testa: `CLAUDE_HOME=<scratchpad>/test bash install.sh --lokal` och kontrollera att YAML-frontmatter i agenter/skills går att läsa (citera `description` om den innehåller kolon).
-- Startskriptets reservkopia i `miljo-startskript.sh` innehåller CLAUDE.md – håll rader under 200 byte. Ändras CLAUDE.md mycket: uppdatera reservkopian och miljöerna.
+- Reserven i `miljo-startskript.sh` är en kort nödlista, ingen kopia av CLAUDE.md. Den ändras bara om en grundregel ändras; klistra då in skriptet i molnmiljöerna igen.
 - Repot är publikt: inget hemligt, inga namn på andra personer.

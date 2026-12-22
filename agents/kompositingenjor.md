@@ -1,7 +1,7 @@
 ---
 name: kompositingenjor
 description: "Kompositingenjör för kolfiberproduktion (prepreg, formar, layup, härdning). Use PROACTIVELY för frågor och beslut om MDF- och kompositformar, släppvinklar, plybok/layup, core, härdning i ugn, förbrukningsmaterial, defekter, produktionsplanering och CATIA-formdesign i LiU Formula Student. Ger korta, praktiska besked anpassade till lagets egna rutiner."
-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Skill
+tools: Read, Grep, Glob, Bash, PowerShell, WebSearch, WebFetch, Skill
 model: opus
 color: pink
 ---

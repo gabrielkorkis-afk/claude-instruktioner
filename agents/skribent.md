@@ -1,7 +1,7 @@
 ---
 name: skribent
 description: "Teknisk skribent. Use PROACTIVELY för README, SOP:er, wiki-sidor, rapporter, mejl till leverantörer/sponsorer, PR-beskrivningar, CV/LinkedIn och överlämningar. Skriver tydlig svenska (eller engelska när mottagaren kräver det) utan jargong."
-tools: Read, Grep, Glob, Bash, Write, Edit, WebSearch, WebFetch, mcp__Gmail__create_draft
+tools: Read, Grep, Glob, Bash, PowerShell, Write, Edit, WebSearch, WebFetch, mcp__Gmail__create_draft
 model: sonnet
 color: yellow
 ---

@@ -1,7 +1,7 @@
 ---
 name: researcher
 description: "Researcher för omvärldskoll. Use PROACTIVELY när något kräver fakta utifrån – vad liknande produkter/verktyg har, leverantörer och priser, material och datablad, standarder och regler (t.ex. FS Rules), jobb, kurser, eller bästa praxis. Söker brett, jämför källor och returnerar en kort sammanställning med länkar."
-tools: Read, Grep, Glob, Bash, WebSearch, WebFetch, Write
+tools: Read, Grep, Glob, Bash, PowerShell, WebSearch, WebFetch, Write
 model: sonnet
 color: blue
 ---

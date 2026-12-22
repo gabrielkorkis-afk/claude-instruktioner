@@ -23,3 +23,5 @@ Genomgång av ~15 tidigare sessioner (hub, ER27-appen, aero/CFD, Jarvis, skola) 
 | En session växte till väldigt mycket kontext och blev dyr | Spara läget och fortsätt i ny session | `/overlamning` |
 | App och skript räknade samma sak och gled isär | En källa till sanning, eller test som jämför dem | `senior-ingenjor`, `granskare` |
 | Förslag på metoder som laget redan valt bort | Lagets rutiner går före läroboken | `kompositingenjor` |
+| Planering, granskning och test staplades på varandra även för små saker, fast nyare modeller (Opus 5.6) kontrollerar sig själva | Rollerna används när uppgiften är stor nog, riktiga körningar och skärmdumpar är kvar | `CLAUDE.md`, `/klart`, `/orkestrera` |
+| Uppdrag sa "pusha till main" även för aero-lowfi-tools, som delas av flera | Repots egen CLAUDE.md går före | `CLAUDE.md`, `/orkestrera` |
