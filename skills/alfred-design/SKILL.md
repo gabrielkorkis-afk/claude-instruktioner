@@ -12,6 +12,8 @@ Alfred ska kännas dyrt och genomtänkt, något Gabbe kan titta på hela dagen u
 - En sak får vara häftig per vy (på Idag: bakgrundsscenen). Allt runt omkring ska vara lika genomarbetat men tyst.
 - Visa riktiga siffror från riktig data, aldrig dekorativ grafik. Samma information får inte stå två gånger på samma vy.
 - Bygg om en del rent hellre än att lägga fler CSS-lager ovanpå gamla.
+- Inget pynt i bakgrunden: inget rutnät, ingen glöd runt ikoner, staplar eller siffror. Undantag: dagens ljusa linje och markören för nu.
+- Byggs något på Idag ska det ritas om när man byter till fliken (`route()`), annars hamnar scenen fel när sidan öppnats i en annan flik.
 
 ## Färger
 | Roll | Värde |
@@ -31,9 +33,11 @@ Alfred ska kännas dyrt och genomtänkt, något Gabbe kan titta på hela dagen u
 ## Typografi
 - Ett typsnitt: **Outfit** (Google Fonts).
 - Tre vikter: **200** för stora siffror, **300** för text, **400** för rubriker och betoning. Aldrig 500–800.
-- Storlekar: 11 (bildtexter, axlar), 12 (etiketter), 13 (listor), 15 (kortrubriker). Stora siffror 28–54 px i vikt 200, sidrubriker 44–72 px i vikt 200.
+- Textstorlekar, bara dessa: 11 (bildtexter, axlar), 12 (etiketter), 13 (listor), 14 (brödtext), 15 (kortrubriker). Stora siffror 28–54 px i vikt 200, sidrubriker 44–72 px i vikt 200.
 - Decimaler och tusental får tonas ned (t.ex. 82,4 där ,4 är grå).
 - Inga etiketter i versaler med spärrning.
+- Ingen hoptryckt småtext: negativt teckenavstånd bara på stora siffror och rubriker.
+- Inga utropstecken eller emojis i texter, inte heller i påminnelser och sammanfattningar.
 
 ## Form och luft
 - Radier: **18 px** för kort och paneler, **12 px** för rutor inuti, **helt runda** för knappar, etiketter, filter och flikar.
@@ -60,5 +64,7 @@ Alfred ska kännas dyrt och genomtänkt, något Gabbe kan titta på hela dagen u
 3. **Titta och döm själv.** Ta skärmdumpar i datorstorlek (1440×900) och mobil (375×812). Jämför med reglerna ovan: färre storlekar, vikter, radier och färger, ingen dubblerad information, inget som klipps eller skrollar i sidled. Rätta och titta igen innan du visar.
 4. **Uppdatera Alfred** med `publish_files` eller `edit_version` mot senaste versionen. Säg "uppdaterat", inte "publicerat".
 5. **Var ärlig:** säg att det är testat med testdata och inte med Gabbes riktiga data.
+
+För en granskning med nya ögon: kör `/unslop` om den är installerad. Reglerna här vinner när de krockar, till exempel behåller vi småkurvorna på Hälsa och bilderna i sidhuvudena.
 
 Arbetsflöde för inspiration: Gabbe skickar ofta reels. Titta på dem med `/video`, beskriv vad som faktiskt visas och föreslå vad som passar Alfred inom reglerna här.
