@@ -8,6 +8,7 @@ agents/senior-ingenjor.md
 agents/skribent.md
 agents/testare.md
 agents/ui-designer.md
+skills/aero-design/SKILL.md
 skills/alfred-design/SKILL.md
 skills/alfred-design/testdata.js
 skills/alfred-design/testdata.md
