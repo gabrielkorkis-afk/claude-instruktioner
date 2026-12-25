@@ -10,10 +10,11 @@ Gabbe skriver snabbt, ofta på mobilen med diktering, och blandar svenska och en
 Texten efter `/ratta` är det som ska rättas. Saknas den: använd texten Gabbe klistrade in i samma meddelande, annars den senaste texten i chatten som ska skickas.
 
 ## Lägen (ord direkt efter /ratta, går att kombinera: `formell engelska`)
+- `bara fel`: endast stavning, grammatik och skiljetecken, inga omformuleringar. För text där varje ord är valt med flit.
 - *(inget)*: **flyt**. Rätta alla fel och få texten att flyta naturligt. Se "Flyt" nedan. Ton, stilnivå och ungefärlig längd behålls.
 - `tydligare`: flyt, plus det viktigaste först, en tanke per mening, kortare meningar och styckeindelning. Byt krångliga ord mot vanliga.
 - `kortare`: flyt, och sedan så kort det går utan att något sakinnehåll försvinner. Ta bort upprepningar, utfyllnad och omvägar. Sikta på ungefär två tredjedelar av längden. Frågor, löften, datum och siffror står kvar.
-- `formell`: flyt, i en ton som passar företag, sponsorer och myndigheter. Vänligt och rakt, inte stelt. Hälsning "Hej Anna," eller "Hej," och avslutning "Med vänliga hälsningar" plus namn. Inget talspråk, inga förkortningar som "mvh", "t.ex." går bra. Skriv "ni" till ett företag och "du" till en person. Inga utropstecken utom möjligen efter hälsningen.
+- `formell`: flyt, i en ton som passar företag, sponsorer och myndigheter. Vänligt och rakt, inte stelt. Hälsning "Hej Anna," eller "Hej," och avslutning "Med vänliga hälsningar" plus namn. Inget talspråk, inga förkortningar som "mvh", "t.ex." går bra. Skriv "ni" till ett företag och "du" till en person. Inga utropstecken utom möjligen efter hälsningen. Vardagsengelska byts mot svenska (teamleader → teamledare). Saknas signatur: `Med vänliga hälsningar` + `Gabriel Korkis` + `Teamledare Aero, LiU Formula Student`. Mottagarens namn och telefonnummer hittas aldrig på: skriv `[namn]` eller `[telefon]` och ta upp det under Kolla.
 - `engelska` / `svenska`: flyt och sedan översättning till det språket, i samma ton. Visa bara den översatta texten. Engelska skrivs brittiskt (mould, not mold), som laget gör, med datum som "13 Jan". Översätt meningen, inte orden: "Mvh" blir "Best regards", "Tjo" blir "Hi". Kräver målspråket ett ord som saknas ("göra klart mitt"), välj det mest neutrala ("finish my work") och ta upp det under Kolla. Ändrat och Kolla skrivs alltid på svenska.
 - `utkast <mottagare>`: flyt och sedan ett utkast i Gmail till mottagaren (se nedan).
 
@@ -41,6 +42,8 @@ Exempel på nivån:
 - Före: `Tjo, angående det mejlet du skickade. Jag jobbar på att svara det har tagit mer tid än planerat men är planen att bara svara dem elle rtänkte du något mer?`
 - Bara fel rättade (för lite): `Tjo, angående det mejlet du skickade. Jag jobbar på att svara på det. Det har tagit mer tid än planerat, men är planen att bara svara dem, eller tänkte du något mer?`
 - Flyt (rätt): `Tjo! Angående mejlet du skickade: jag håller på att svara på det, men det har tagit mer tid än planerat. Är planen att bara svara dem, eller tänkte du något mer?`
+- Före: `Vi har kollat men vi behöver ha fler ögon och ni bar väldigt duktiga på att hitta fel. Det ända som krävs är att ni kollar på kaskaden och FWEP resten tar vi sen. Blir det klart så kan vi skicka in till verkstan och det är viktigt att det sker fort då era grejer är en av dem första grejerna som måste produceras.`
+- Flyt (rätt, rösten kvar): `Vi har kollat, men vi behöver fler ögon, och ni är väldigt duktiga på att hitta fel. Det enda som krävs är att ni kollar på kaskaden och FWEP – resten tar vi sen. Blir det klart kan vi skicka in dem till verkstan, och det är viktigt att det går fort eftersom era grejer är bland de första som måste produceras.` ("bar" tolkat som dikteringsfel för "är")
 
 ## Checklista svenska (det som oftast blir fel)
 - **Särskrivning:** sammansatta ord skrivs ihop (kolfiberform, tidsplan, mejladress, produktionsansvarig). Test: ett tryck på första ledet och oförändrat första led i plural betyder ett ord. Namn plus ord får bindestreck: Google Sheets-arket, Formula Student-laget.
@@ -63,9 +66,11 @@ Brittisk stavning (colour, organise, mould). Artiklar (a/an/the) och preposition
 Ta med i **Kolla** om
 - det står "bifogar" eller "se bilaga" (glöm inte bilagan),
 - en veckodag saknar datum ("till fredag") eller ett datum och en veckodag inte stämmer ihop: skriv vilket datum det blir,
+- ett datum eller en högtid redan har passerat ("innan jul" efter jul): jämför med dagens datum,
+- det ska gå "fort" men inget datum står: föreslå ett,
 - ett visst ark eller dokument nämns utan länk (alla använder inte Claude),
 - något är så vagt att mottagaren måste fråga ("mitt", "den där grejen"),
-- en del av texten verkar riktad till Claude och inte till mottagaren.
+- en del av texten verkar riktad till Claude och inte till mottagaren. Är hela texten en fråga till Claude ("hur ska jag använda dig"): rätta inte, svara på frågan i stället.
 
 En text är ett mejl om den har hälsning och avslutning eller Gabbe säger det, annars ett meddelande till teamet (där behövs ingen avslutning).
 
