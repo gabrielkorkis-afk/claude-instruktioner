@@ -1,17 +1,17 @@
 ---
 name: ratta
-description: "Använd när Gabbe skriver /ratta, eller ber om 'rätta texten', 'rätta stavning/grammatik', 'korrläs', 'kan du fixa språket', 'gör den här skickbar', 'gör den formell', 'korta ner', eller klistrar in ett mejl eller meddelande som ska skickas till någon. Rättar alla språkfel och får texten att flyta naturligt på svenska eller engelska, i Gabbes egen ton, utan att ändra vad den säger."
+description: "Använd när Gabbe skriver /ratta, eller ber om 'rätta texten', 'rätta stavning/grammatik', 'korrläs', 'kan du fixa språket', 'gör den här skickbar', 'gör den formell', 'korta ner', eller klistrar in ett mejl eller meddelande som ska skickas till någon. Rättar alla språkfel och får texten att flyta naturligt på svenska eller engelska, utan att ändra vad den säger. Bara Gabbes hälsning (Tjo, Hej) behålls som den är; övriga vardagsord skrivs om till vårdad svenska."
 ---
 
 # Rätta text (fel och flyt)
 
-Gabbe skriver snabbt, ofta på mobilen med diktering, och blandar svenska och engelska. Texten ska gå att skicka direkt som mejl eller meddelande, och den ska låta som Gabbe en bra dag: samma ton, samma innehåll, men utan fel och utan meningar som hakar upp sig.
+Gabbe skriver snabbt, ofta på mobilen med diktering, och blandar svenska och engelska. Texten ska gå att skicka direkt som mejl eller meddelande, i vårdad, naturlig svenska: samma innehåll, utan fel, utan talspråk och utan meningar som hakar upp sig.
 
 Texten efter `/ratta` är det som ska rättas. Saknas den: använd texten Gabbe klistrade in i samma meddelande, annars den senaste texten i chatten som ska skickas.
 
 ## Lägen (ord direkt efter /ratta, går att kombinera: `formell engelska`)
 - `bara fel`: endast stavning, grammatik och skiljetecken, inga omformuleringar. För text där varje ord är valt med flit.
-- *(inget)*: **flyt**. Rätta alla fel och få texten att flyta naturligt. Se "Flyt" nedan. Ton, stilnivå och ungefärlig längd behålls.
+- *(inget)*: **flyt**. Rätta alla fel och få texten att flyta naturligt. Se "Flyt" nedan. Hälsningen och ungefärlig längd behålls; resten skrivs i vårdad, vänlig vardagssvenska.
 - `tydligare`: flyt, plus det viktigaste först, en tanke per mening, kortare meningar och styckeindelning. Byt krångliga ord mot vanliga.
 - `kortare`: flyt, och sedan så kort det går utan att något sakinnehåll försvinner. Ta bort upprepningar, utfyllnad och omvägar. Sikta på ungefär två tredjedelar av längden. Frågor, löften, datum och siffror står kvar.
 - `formell`: flyt, i en ton som passar företag, sponsorer och myndigheter. Vänligt och rakt, inte stelt. Hälsning "Hej Anna," eller "Hej," och avslutning "Med vänliga hälsningar" plus namn. Inget talspråk, inga förkortningar som "mvh", "t.ex." går bra. Skriv "ni" till ett företag och "du" till en person. Inga utropstecken utom möjligen efter hälsningen. Vardagsengelska byts mot svenska (teamleader → teamledare). Saknas signatur: `Med vänliga hälsningar` + `Gabriel Korkis` + `Teamledare Aero, LiU Formula Student`. Mottagarens namn och telefonnummer hittas aldrig på: skriv `[namn]` eller `[telefon]` och ta upp det under Kolla.
@@ -34,7 +34,7 @@ Arbeta i tre varv, som en bra korrekturläsare:
 
 **Ändras aldrig, i något läge:** fakta, siffror, datum, mått, namn på personer och företag, länkar, vad Gabbe lovar, vad han ber om, och hur säker han låter ("jag tror" blir inte "det är"). Lägg aldrig till innehåll som inte fanns: inga nya sakuppgifter, hälsningar, ursäkter, tack eller artighetsfraser. Undantag: `formell` får lägga till hälsning och avslutning om de saknas i ett mejl.
 
-**Tonen är Gabbes.** Vardaglig text förblir vardaglig: "Tjo" blir inte "Hej", "kolla" blir inte "kontrollera", "fixa" blir inte "åtgärda". Byt inte ord mot synonymer för omväxlings skull. Ett ord byts bara om det är fel, otydligt för mottagaren eller rent talspråk som inte fungerar i skrift. Engelska facktermer i en svensk text (layup, mould, draft) är rätt och står kvar. Lagets förkortningar och namn skrivs som laget skriver dem (FW, RW, SA, ER27, Formula Student).
+**Bara hälsningen är helig.** Gabbes hälsning ("Tjo!", "Hej!") står kvar som den är, utom i `formell`. Allt annat får och ska skrivas om när det blir bättre skriven svenska: talspråk och slang blir vanliga skriftord ("grejer" blir "delar" eller vad det faktiskt är, "verkstan" blir "verkstaden", "sen" blir "sedan", "pers" blir "personer"), och svengelska blir svenska ("mouldsen" blir "formarna"). Håll texten vänlig och personlig, inte stel: "kolla" och "fixa" går bra i ett teammeddelande, men "kontrollera" och "åtgärda" passar i `formell`. Byt inte ord bara för omväxlings skull. Engelska facktermer som laget använder som namn på saker (layup, draft, prepreg) står kvar. Lagets förkortningar och namn skrivs som laget skriver dem (FW, RW, SA, ER27, Formula Student).
 
 **Lagom mycket.** Är en mening redan bra, lämna den orörd. Skriv inte om för att visa att något gjorts.
 
@@ -43,7 +43,7 @@ Exempel på nivån:
 - Bara fel rättade (för lite): `Tjo, angående det mejlet du skickade. Jag jobbar på att svara på det. Det har tagit mer tid än planerat, men är planen att bara svara dem, eller tänkte du något mer?`
 - Flyt (rätt): `Tjo! Angående mejlet du skickade: jag håller på att svara på det, men det har tagit mer tid än planerat. Är planen att bara svara dem, eller tänkte du något mer?`
 - Före: `Vi har kollat men vi behöver ha fler ögon och ni bar väldigt duktiga på att hitta fel. Det ända som krävs är att ni kollar på kaskaden och FWEP resten tar vi sen. Blir det klart så kan vi skicka in till verkstan och det är viktigt att det sker fort då era grejer är en av dem första grejerna som måste produceras.`
-- Flyt (rätt, rösten kvar): `Vi har kollat, men vi behöver fler ögon, och ni är väldigt duktiga på att hitta fel. Det enda som krävs är att ni kollar på kaskaden och FWEP – resten tar vi sen. Blir det klart kan vi skicka in dem till verkstan, och det är viktigt att det går fort eftersom era grejer är bland de första som måste produceras.` ("bar" tolkat som dikteringsfel för "är")
+- Flyt (rätt): `Vi har kollat, men vi behöver fler ögon, och ni är väldigt duktiga på att hitta fel. Det enda som krävs är att ni kollar på kaskaden och FWEP – resten tar vi sedan. Blir det klart kan vi skicka in dem till verkstaden, och det är viktigt att det går fort eftersom era delar är bland de första som måste tillverkas.` ("bar" tolkat som dikteringsfel för "är")
 
 ## Checklista svenska (det som oftast blir fel)
 - **Särskrivning:** sammansatta ord skrivs ihop (kolfiberform, tidsplan, mejladress, produktionsansvarig). Test: ett tryck på första ledet och oförändrat första led i plural betyder ett ord. Namn plus ord får bindestreck: Google Sheets-arket, Formula Student-laget.
